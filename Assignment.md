@@ -1,3 +1,5 @@
+For the PG DO - CI/CD Pipeline with Jenkins class project I chose to do project 2: Architecting Jenkins Pipeline for Scale.
+
 # Requirements
 The specific requirements as laid out in the assignment were tracked as issues.
 For a quick overview of the erquirements and how they were each addressed see the
@@ -6,6 +8,6 @@ For a quick overview of the erquirements and how they were each addressed see th
 
 # Approach
 * Create a simple webapp using the [Spring Initializer web tool](https://start.spring.io) in the project's [application](../../application) folder
-* Set up Jenkins on the server
-* Set up an AWS EC2 instance to run tomcat
-* Generate build job, test and deploy jobs within Jenkins (triggering each other in a poor-man's pipeline)
+* Set up the Jenkins manager and two Jenkins worker nodes on AWS EC2 instances
+* Set up a pipeline job defining a Jenkinsfile
+* Update the pipeline job to execute the build and test on the worker nodes
