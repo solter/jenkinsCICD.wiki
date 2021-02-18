@@ -2,7 +2,9 @@ This page demonstrates that all the requirements for the assginment were met.
 
 # Table of Contents
 * [Create Spring Boot App](#create-spring-boot-app)
-  * [Use Maven for the build tool](#use-maven-for-the-build-tool)
+* [Create Jenkins Architecture across AWS EC2 instances](#create-jenkins-architecture-across-aws-ec2-instances)
+* [Create Jenkins build pipeline](#create-jenkins-build-pipeline)
+* [Distribute pipeline tasks across agents](#distribute-pipeline-tasks-across-agents)
 
 # Create Spring boot app
 [Requirement #1](../../issues/1)
@@ -18,12 +20,12 @@ The history of the work done on this repository can be found on the
 [Insights: Network](https://github.com/solter/jenkinsCICD/network) page.
 
 The first 3 sub-requirements can be seen to be met by the from the following screenshot:
-![Build Screenshot](TODO)
+![Build Screenshot](https://github.com/solter/jenkinsCICD/wiki/img/req1Evidence.png)
 showing a successful maven build (executed in the [application](../../application) directory)
 with 1 passing unit test and finishing with the spring-boot package step.
 
 # Create Jenkins Architecture across AWS EC2 instances 
-Requirement #2
+[Requirement #2](../../issues/2)
 ## Create an AWS EC2 server instance with Jenkins install to act as the controller
 
 ## Create two other AWS EC2 instances
@@ -31,7 +33,7 @@ Requirement #2
 ## Configure two non-controller instances as distinct Jenkins agents
 
 # Create Jenkins build pipeline
-Requirement #3
+[Requirement #3](../../issues/3)
 ## Create pipeline job with a JenkinsFile
 
 ## Configure pipeline to have a build and a test stage
@@ -39,7 +41,7 @@ Requirement #3
 ## Configure pipeline build triggers on the controller instance (do a scheduled and on-push trigger)
 
 # Distribute pipeline tasks across agents
-Requirement #4
+[Requirement #4](../../issues/4)
 ## Build (compile) stage will be performed exclusively on one agent
 
 ## Testing will be performed exclusively on the other agent
