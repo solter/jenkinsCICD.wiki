@@ -9,4 +9,9 @@
 ![Running instances](https://github.com/solter/jenkinsCICD/wiki/img/ec2Instances.png)
 
 ## EC2 Instance Setup
-TODO
+### Prerequisites
+* Ensure Ansible is installed
+  * I installed ansible into a virtual environment 
+    (see the [official docs](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html#virtual-environments)) 
+    on a WSL version of Ubuntu).
+* Make sure you have the ssh key to access the EC2 instances
