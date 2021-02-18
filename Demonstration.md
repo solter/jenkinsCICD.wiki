@@ -1,30 +1,45 @@
 This page demonstrates that all the requirements for the assginment were met.
 
-# Create Spring boot app (#1)
-## Use Maven for the build tool
+# Table of Contents
+* [Create Spring Boot App](#create-spring-boot-app)
+  * [Use Maven for the build tool](#use-maven-for-the-build-tool)
 
-## Use spring boot to create a simple application
+# Create Spring boot app
+[Requirement #1](../../issues/1)
 
-## Create at least one JUnit test
+This was further decomposed into the following sub-requirements:
+1. Use Maven for the build tool
+2. Use spring boot to create a simple application
+3. Create at least one JUnit test
+4. Use Git to track the history of the application
 
-## Use Git to track the history of the application
-The git history of this application can be found on the [Insights: Network](https://github.com/solter/jenkinsCICD/network) for this GitHub repository.
+Sub-requirement (4) can be verified since this is a GitHub repository.
+The history of the work done on this repository can be found on the 
+[Insights: Network](https://github.com/solter/jenkinsCICD/network) page.
 
-# Create Jenkins Architecture across AWS EC2 instances (#2)
+The first 3 sub-requirements can be seen to be met by the from the following screenshot:
+![Build Screenshot](TODO)
+showing a successful maven build (executed in the [application](../../application) directory)
+with 1 passing unit test and finishing with the spring-boot package step.
+
+# Create Jenkins Architecture across AWS EC2 instances 
+Requirement #2
 ## Create an AWS EC2 server instance with Jenkins install to act as the controller
 
 ## Create two other AWS EC2 instances
 
 ## Configure two non-controller instances as distinct Jenkins agents
 
-# Create Jenkins build pipeline (#3)
+# Create Jenkins build pipeline
+Requirement #3
 ## Create pipeline job with a JenkinsFile
 
 ## Configure pipeline to have a build and a test stage
 
 ## Configure pipeline build triggers on the controller instance (do a scheduled and on-push trigger)
 
-# Distribute pipeline tasks across agents (#4)
+# Distribute pipeline tasks across agents
+Requirement #4
 ## Build (compile) stage will be performed exclusively on one agent
 
 ## Testing will be performed exclusively on the other agent
