@@ -7,7 +7,7 @@ This page demonstrates that all the requirements for the assginment were met.
 * [Distribute pipeline tasks across agents](#distribute-pipeline-tasks-across-agents)
 
 # Create Spring boot app
-[Requirement #1](../../issues/1)
+[Requirement #1](../issues/1)
 
 This was further decomposed into the following sub-requirements:
 1. Use Maven for the build tool
@@ -26,7 +26,7 @@ showing a successful maven build (executed in the [application](../../applicatio
 with 1 passing unit test and finishing with the spring-boot package step.
 
 # Create Jenkins Architecture across AWS EC2 instances 
-[Requirement #2](../../issues/2)
+[Requirement #2](../issues/2)
 
 ## Create an AWS EC2 server instance with Jenkins install to act as the controller
 Here is the screenshot of the Jenkins agent running on the `ec2-18-191-49-118.us-east-2.compute.amazonaws.com` instance:
@@ -59,7 +59,7 @@ And here is the configuration for each node:
 showing that the build and test nodes are running on the EC2 instances which are _not_ running the controller.
 
 # Create Jenkins build pipeline
-[Requirement #3](../../issues/3)
+[Requirement #3](../issues/3)
 ## Create pipeline job with a JenkinsFile
 The pipeline is defined in the [JenkinsFile](../../JenkinsFile) at the root of the repo.
 Here is a screenshot of Jenkins using the pipeline file to perform builds:
@@ -78,10 +78,10 @@ every two minutes
 ![Job Triggers](./img/job_trigger.png)
 
 # Distribute pipeline tasks across agents
-[Requirement #4](../../issues/4)
+[Requirement #4](../issues/4)
 
 ## Build (compile) stage will be performed exclusively on one agent
-On [line 6 of the JenkinsFile](../../blob/main/JenkinsFile#L6), the build stage is configured to only run on
+On [line 6 of the JenkinsFile](../blob/main/JenkinsFile#L6), the build stage is configured to only run on
 the node with the "build" label (which will be the ec2-3-133-147-115 EC2 server as shown above).
 
 The log for the build stage shows that this is indeed the case, where the controller is the ec2-18-191-49-118 server
@@ -91,7 +91,7 @@ as shown in the EC2 instances configuration above)
 ![Selected logs from the Build stage](./img/build_stage_logs.png)
 
 ## Testing will be performed exclusively on the other agent
-On [line 17 of the JenkinsFile](../../blob/main/JenkinsFile#L17), the test stage is configured to only run on
+On [line 17 of the JenkinsFile](../blob/main/JenkinsFile#L17), the test stage is configured to only run on
 the node with the "test" label (which will be the ec2-18-217-113-54 EC2 server as shown above).
 
 The log for the build stage shows that this is indeed the case, where the controller is the ec2-18-191-49-118 server
@@ -101,7 +101,7 @@ as shown in the EC2 instances configuration above)
 ![Selected logs from the Build stage](./img/test_stage_logs.png)
 
 ## Agent selection will be specified in the JenkinsFile
-As mentioned above, the allocation of stage execution is done in the [JenkinsFile](../../blob/main/JenkinsFile).
+As mentioned above, the allocation of stage execution is done in the [JenkinsFile](../blob/main/JenkinsFile).
 
 ## Controller must monitor status of stages on agents
 As shown in the images above, the Jenkins instance running on the controller server has complete
