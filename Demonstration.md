@@ -20,7 +20,7 @@ The history of the work done on this repository can be found on the
 [Insights: Network](https://github.com/solter/jenkinsCICD/network) page.
 
 The first 3 sub-requirements can be seen to be met by the from the following screenshot:
-![Build Screenshot](../img/req1Evidence.png)
+![Build Screenshot](./img/req1Evidence.png)
 
 showing a successful maven build (executed in the [application](../../application) directory)
 with 1 passing unit test and finishing with the spring-boot package step.
