@@ -22,7 +22,7 @@ The history of the work done on this repository can be found on the
 The first 3 sub-requirements can be seen to be met by the from the following screenshot:
 ![Build Screenshot](./img/req1Evidence.png)
 
-showing a successful maven build (executed in the [application](../../application) directory)
+showing a successful maven build (executed in the [application](../tree/application) directory)
 with 1 passing unit test and finishing with the spring-boot package step.
 
 # Create Jenkins Architecture across AWS EC2 instances 
@@ -61,7 +61,7 @@ showing that the build and test nodes are running on the EC2 instances which are
 # Create Jenkins build pipeline
 [Requirement #3](../issues/3)
 ## Create pipeline job with a JenkinsFile
-The pipeline is defined in the [JenkinsFile](../../JenkinsFile) at the root of the repo.
+The pipeline is defined in the [JenkinsFile](../blob/main/JenkinsFile) at the root of the repo.
 Here is a screenshot of Jenkins using the pipeline file to perform builds:
 
 ![Job History](./img/job_history.png)
