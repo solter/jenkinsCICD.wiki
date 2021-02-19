@@ -34,8 +34,8 @@ And there should be three instances that are running, showing up as follows:
 
 ### Steps
 1. Use the ansible scripts to set up the systems
-   1. Navigate to the [infrastructure/ansible](../../infrastructure/ansible/) directory
-   2. Update the [inventory/aws.yml](../../infrastructure/ansible/inventory/aws.yml) file with your EC2 instances
+   1. Navigate to the [infrastructure/ansible](../../tree/main/infrastructure/ansible) directory
+   2. Update the [inventory/aws.yml](../../blob/infrastructure/ansible/inventory/aws.yml) file with your EC2 instances
       * The version that is in this repo has the inventory for Peter Solfest's instances
       * Note that Peter Solfest's instances cannot be accessed remotely anywhere but from Peter's personal PC
    3. Set up the controller server `ansible-playbook -i inventory playbooks/controller.yml`
@@ -98,7 +98,7 @@ Note that this must be performed _after_ the EC2 instances are set up.
 8. Wait a few seconds and refresh the status of the nodes
    * At this point, you should see three different nodes as shown in the following screenshot
 
-![Running Nodes](../img/running_jenkins_nodes.png)
+![Running Nodes](./img/running_jenkins_nodes.png)
 
 ## Setting Up The Build Pipeline
 1. Open the Blue Ocean interface in Jenkins
