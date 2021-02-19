@@ -11,10 +11,18 @@
 ## EC2 Creation
 1. Log into AWS and navigate to the EC2 services page
 2. Create 3 Ubuntu Server 20.04 LTS instances
-   1. Created using t2.micro instance type ![Running instances](../img/ec2Instances.png)
+   1. Created using t2.micro instance type
    2. Set up security group allowing 
       * all traffic from "My IP" (enabling access from local machine)
       * all traffic from the security group (enabling access accross servers)
+
+After the creation, the security group should have a ruleset that looks like the following:
+
+![Inbound Rules](./img/ec2_security_group_rules.png)
+
+And there should be three instances that are running, showing up as follows:
+
+![EC2 Instances](./img/ec2Instances.png)
 
 ## EC2 Instance Setup
 ### Prerequisites
