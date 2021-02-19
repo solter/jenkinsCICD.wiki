@@ -2,6 +2,9 @@
   * [EC2 Creation](#ec2-creation)
   * [EC2 Instance Setup](#ec2-instance-setup)
 * [Jenkins Setup](#jenkins-setup)  
+  * [Initial System Setup](#initial-system-setup)
+  * [Set Up The Credentials](#set-up-the-credentials)
+  * [Add The Nodes](#add-the-nodes)
 
 # AWS EC2 Setup
 ## EC2 Creation
@@ -57,8 +60,9 @@ Note that this must be performed _after_ the EC2 instances are set up.
 7. Navigate to Jenkins -> Manage Plugins 
 8. Install the "Blue Ocean" plugin
 
-## Set up the SSH credentials
-1. Naviate to Manage Jenkins -> Manage Credentials
+## Set Up The Credentials
+### SSH For Agent Access
+1. Navigate to Manage Jenkins -> Manage Credentials
 2. In the Jenkins store, add a new credential to the global domain
 3. Fill in the form with
    * Kind: SSH Username with private key
@@ -68,7 +72,27 @@ Note that this must be performed _after_ the EC2 instances are set up.
    * In the "Private Key" field add the contents of the /var/lib/jenkins/.ssh/id_rsa private key file
    * Leave the passphrase empty (due to how the ssh key was generated in the previous section)
 
-## Add the nodes
+### GitHub Access
+1. Log into GitHub
+2. Go into settings -> Developer Settings
+3. Open Personal Access Tokens
+4. Generate a new token with the following permissions
+  * repo (all)
+  * write:repo_hook (under admin:repo_hook)
+  * read:repo_hook (under admin:repo_hook)
+  * read:user (under user)
+  * user:email (under user)
+5. Navigate to Manage Jenkins -> Manage Credentials
+6. In the Jenkins store, add a new credential to the global domain
+7. Fill in the form with
+  * kind: Username with password
+  * Scope: Global
+  * Username: Jenkins
+  * Password: the personal access token generated in step 4
+  * ID: github-pat
+  * Description: GitHub Personal Access Token
+
+## Add The Nodes
 1. Navigate to Manage Jenkins -> Manage Nodes and Clouds
 2. Add a New Node named "build_agent" and check the Permanent Agent
 3. Use the following settings for the agent (use defaults for non-specified fields)
