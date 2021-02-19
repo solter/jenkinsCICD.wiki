@@ -26,11 +26,25 @@ with 1 passing unit test and finishing with the spring-boot package step.
 
 # Create Jenkins Architecture across AWS EC2 instances 
 [Requirement #2](../../issues/2)
+
 ## Create an AWS EC2 server instance with Jenkins install to act as the controller
+Here is the screenshot of the Jenkins agent running on the `ec2-18-191-49-118.us-east-2.compute.amazonaws.com` instance:
+![Jenkins running on ](../img/jenkins_exists_on_controller.png)
 
 ## Create two other AWS EC2 instances
+Here is a screenshot of the EC2 dashboard showing three EC2 instances running:
+![Three EC2 Instances](./img/ec2Instances.png)
 
 ## Configure two non-controller instances as distinct Jenkins agents
+Here are the three Jenkins nodes reported as running:
+![Jenkins Nodes](./img/running_jenkins_nodes.png)
+
+And here is the configuration for each node:
+![Build Node Config](./img/build_agent_node_cfg.png)
+![Test Node Config](./img/test_agent_node_cfg.png)
+![Controller Node Config](./img/controller_node_cfg.png)
+
+showing that the build and test nodes are running on the EC2 instances which are _not_ running the controller.
 
 # Create Jenkins build pipeline
 [Requirement #3](../../issues/3)
