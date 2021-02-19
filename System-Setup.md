@@ -98,3 +98,7 @@ Note that this must be performed _after_ the EC2 instances are set up.
 3. Create a personal access token and authenticate against GitHub
 4. Select the organization
 5. Select the repository
+6. After it has run once, open up the configuration
+7. Navigate to the "Scan Repository Triggers"
+8. Check "Periodically if not otherwise run" and set the interval
+   * This is necessary since the recommended EC2 setup does _not_ allow GitHub hooks to access Jenkins
