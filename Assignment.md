@@ -9,5 +9,6 @@ For a quick overview of the erquirements and how they were each addressed see th
 # Approach
 * Create a simple webapp using the [Spring Initializer web tool](https://start.spring.io) in the project's [application](../../application) folder
 * Set up the Jenkins manager and two Jenkins worker nodes on AWS EC2 instances
+  * Note: I set up the AWS EC2 instances on my personal AWS account
 * Set up a pipeline job defining a Jenkinsfile
 * Update the pipeline job to execute the build and test on the worker nodes
