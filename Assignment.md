@@ -1,10 +1,9 @@
-For the PG DO - CI/CD Pipeline with Jenkins class project I chose to do project 2: Architecting Jenkins Pipeline for Scale.
+For the PG DO - Configuration Management with Chef, Puppet and Ansible class project I chose to do project 1: CI/CD Deployment using Ansible CM Tool.
 
 # Requirements
-The specific requirements as laid out in the assignment were tracked as issues.
-For a quick overview of the erquirements and how they were each addressed see the
-[issues with requirements label](https://github.com/solter/jenkinsCICD/issues?q=label%3Arequirement+) 
-(each requirement was opened with the line from the assignment, and a comment has been added that states where to find the demo material proving it was met).
+* Set up a Jenkins Server which supports Ansible provisioning (via the Ansible plugin)
+* Use Jenkins to build, test and deploy a Spring Boot WebApp
+* Have Jenkins invoke ansible to deploy (copy and start) the webapp to the target web server
 
 # Approach
 * Create a simple webapp using the [Spring Initializer web tool](https://start.spring.io) in the project's [application](../tree/main/application) folder
@@ -12,3 +11,5 @@ For a quick overview of the erquirements and how they were each addressed see th
   * Note: I set up the AWS EC2 instances on my personal AWS account
 * Set up a pipeline job defining a Jenkinsfile
 * Update the pipeline job to execute the build and test on the worker nodes
+* Update the pipeline job to deploy the webapp using the Ansible plugin (see the [JenkinsFile](../tree/main/JenkinsFile))
+* Create the deploy playbook to copy over the Spring Boot jar, then start it as a webserver (see [deploy.yml](../tree/main/infrastructure/ansible/playbooks/deploy.yml)
