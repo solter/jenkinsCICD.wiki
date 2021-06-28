@@ -12,4 +12,4 @@ For the PG DO - Configuration Management with Chef, Puppet and Ansible class pro
 * Set up a pipeline job defining a Jenkinsfile
 * Update the pipeline job to execute the build and test on the worker nodes
 * Update the pipeline job to deploy the webapp using the Ansible plugin (see the [JenkinsFile](../tree/main/JenkinsFile))
-* Create the deploy playbook to copy over the Spring Boot jar, then start it as a webserver (see [deploy.yml](../tree/main/infrastructure/ansible/playbooks/deploy.yml)
+* Create the deploy playbook to copy over the Spring Boot jar, then start it as a webserver (see [deploy.yml](../tree/main/infrastructure/ansible/playbooks/deploy.yml))
