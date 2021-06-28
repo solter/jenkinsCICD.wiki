@@ -68,6 +68,7 @@ Note that this must be performed _after_ the EC2 instances are set up.
 6. Set up a user account
 7. Navigate to Jenkins -> Manage Plugins 
 8. Install the "Blue Ocean" plugin
+9. Install the Ansible plugin (note that Ansible was installed via apt in the controller.yml file)
 
 ## Set Up The Credentials
 ### SSH For Agent Access
